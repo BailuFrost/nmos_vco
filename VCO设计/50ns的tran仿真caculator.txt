@@ -1,0 +1,10 @@
+差分输出电压：
+VT("/V1") - VT("/V2")
+
+稳态下的峰峰值，稳态取最后10ns：
+ymax(clip(VT("/V1") - VT("/V2") 40n 50n))
+- ymin(clip(VT("/V1") - VT("/V2") 40n 50n))
+
+稳态下的频率，稳态仍取最后10ns：
+10 / (cross(clip(VT("/V1") - VT("/V2") 40n 50n) 0 11 "rising" nil nil)
+    - cross(clip(VT("/V1") - VT("/V2") 40n 50n) 0 1  "rising" nil nil))

@@ -1,0 +1,4 @@
+INCLUDE /opt/Cdence/IC617/share/cdssetup/dfII/cds.lib
+DEFINE tsmc18rf /opt/Library/tsmc018/tsmc18rf
+#Removed by ddDeleteObj: DEFINE bailufrost /home/rfic/SMIC18/bailufrost
+DEFINE bailufrost /home/rfic/TSMC18/bailufrost
